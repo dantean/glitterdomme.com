@@ -1,4 +1,4 @@
-﻿:root {
+:root {
   color-scheme: dark;
   --background: #160b20;
   --surface: #392044;
@@ -20,7 +20,7 @@ body {
   flex-direction: column;
   min-height: 100vh;
   margin: 0;
-  background: radial-gradient(ellipse at 24% 8%, var(--surface), transparent 64%), var(--background);
+  background: #120523;
   color: var(--ivory);
   font: 1rem/1.7 var(--sans);
 }
@@ -29,33 +29,17 @@ a:focus-visible { outline: 2px solid var(--ivory); outline-offset: 4px; }
 .skip { position: fixed; top: .6rem; left: 1rem; z-index: 3; padding: .65rem 1rem; background: var(--background); }
 .skip:not(:focus) { clip-path: inset(50%); }
 
-.glitter { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
-.glitter span {
-  position: absolute;
-  top: var(--y);
-  left: var(--x);
-  width: var(--size);
-  height: var(--size);
-  background: radial-gradient(circle, #fff5dc 12%, #e7c07180 40%, transparent 72%);
-  opacity: .36;
-  transform: translate(-50%, -50%);
-  animation: twinkle var(--duration) var(--delay) ease-in-out infinite;
+.glitter {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 35% center;
+  background: url("royal-purple.svg") 35% center / cover no-repeat;
+  pointer-events: none;
+  z-index: -1;
 }
-.glitter .glint {
-  background:
-    radial-gradient(ellipse 1px 50% at center, #fff5dc, transparent),
-    radial-gradient(ellipse 50% 1px at center, #fff5dc, transparent),
-    radial-gradient(circle, #d4af6180, transparent 70%);
-}
-@keyframes twinkle {
-  0%, 100% { opacity: .14; transform: translate(-50%, -50%) scale(.6); }
-  40% { opacity: .88; transform: translate(calc(-50% + 5px), calc(-50% - 8px)) scale(1.15); }
-  75% { opacity: .34; transform: translate(calc(-50% + 9px), calc(-50% - 3px)) scale(.8); }
-}
-@media (prefers-reduced-motion: reduce) {
-  .glitter span { animation: none; }
-}
-
 .shell { width: min(calc(100% - 3rem), 75rem); margin-inline: auto; }
 .masthead {
   position: sticky;
@@ -179,7 +163,6 @@ h2 { margin: 0; font-size: clamp(1.65rem, 4vw, 2.6rem); }
   .hero-image { grid-row: 1; width: min(100%, 29rem); margin-inline: auto; aspect-ratio: 4 / 5; }
   .hero-image img { object-position: center 30%; }
   .home-links a { font-size: 1.15rem; }
-  .glitter span:nth-child(even) { display: none; }
 }
 
 .gift-list { list-style: none; padding: 0; margin: 0; }
