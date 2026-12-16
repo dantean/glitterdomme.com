@@ -1,9 +1,5 @@
 # glitterdomme.com
 
-Open `dist/index.html` in a browser. The four pages work from local files without installing dependencies. The external Google Form requires an internet connection.
+Serve the contents of `dist` as a static site. Open `dist/index.html` for a local preview.
 
-Home and About Me copy live in `dist/index.html` and `dist/about.html`.
-
-The Sessions page lists requirements and rates, followed by a link to the external Google Form. Update the copy and form link in `dist/session.html`.
-
-The contents of `dist` are ready to serve with any static file host.
+The homepage uses a portrait, title artwork and animated gold glitter over a purple SVG. The About Me, My Kinks, Gifts For A Goddess and Request An Audience pages contain placeholder copy and are marked noindex. The old session URL redirects to the audience page.
