@@ -1,11 +1,11 @@
-.inside.kinks {
+.inside.kinks, .inside.audience {
   width: 92%;
   max-width: 46em;
   margin: clamp(28px, 4vw, 80px) auto;
   font-size: clamp(17px, 1.45vw, 22px);
   color: #f3dca8;
 }
-.kinks h1 {margin-bottom: .45em; color: #ffe29a}
+.kinks h1, .audience h1 {margin-bottom: .45em; color: #ffe29a}
 .collection {
   background: linear-gradient(125deg, #220631f5, #12021ee8);
   border: 1px solid #d4af6180;

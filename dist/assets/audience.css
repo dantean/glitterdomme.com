@@ -1,0 +1,18 @@
+.audience ul {columns: 1}
+.audience li + li {margin-top: .45em}
+.audience strong, .audience td {color: #ffe29a}
+.audience table {width: 100%; border-collapse: collapse; font: inherit}
+.audience th, .audience td {
+  padding: .55em .3em;
+  border-bottom: 1px solid #d4af6144;
+  text-align: left;
+  font-weight: normal;
+}
+.audience thead {background: #0005; color: #ffe29a}
+.audience tr > :last-child {
+  text-align: right;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+#pricing-note {margin-top: 1em; font-size: .95em}
+.audience h1 {text-wrap: balance}
