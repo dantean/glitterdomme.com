@@ -1,0 +1,33 @@
+.inside.kinks {
+  width: 92%;
+  max-width: 46em;
+  margin: clamp(28px, 4vw, 80px) auto;
+  font-size: clamp(17px, 1.45vw, 22px);
+  color: #f3dca8;
+}
+.kinks h1 {margin-bottom: .45em; color: #ffe29a}
+.collection {
+  background: linear-gradient(125deg, #220631f5, #12021ee8);
+  border: 1px solid #d4af6180;
+  padding-inline: clamp(18px, 4vw, 64px);
+  box-shadow: 0 14px 45px #10001966;
+}
+.collection section {padding-block: 1.6em}
+.collection section + section {border-top: 1px solid #d4af6160}
+.collection h2 {
+  margin: 0 0 .65em;
+  color: #ffe29a;
+  font-size: 1.4em;
+  font-weight: normal;
+  line-height: 1.25;
+  text-shadow: 0 0 9px #ffb90055;
+  text-wrap: balance;
+}
+.collection h2::before {content: '✦ ' / ''; font-size: .75em; color: #ebc574}
+.collection p:last-child {margin-bottom: 0}
+.collection ul {columns: 2; margin: 0; padding: 0; list-style: none}
+.collection li {break-inside: avoid; padding: .22em 0 .22em 1.4em; position: relative}
+.collection li::before {content: '✦' / ''; position: absolute; left: 0; color: #ebc574}
+@media (max-width: 640px) {
+  .collection ul {columns: 1}
+}

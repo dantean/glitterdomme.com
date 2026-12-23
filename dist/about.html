@@ -7,15 +7,55 @@
 <title>About Me | Glitter Goddess Jen</title>
 <link rel="stylesheet" href="assets/site.css">
 <script defer src="assets/glitter.js"></script>
+<link rel="stylesheet" href="assets/about.css">
+<script defer src="assets/about.js"></script>
 </head>
 <body>
 <header>
 <a class="logo" href="index.html" aria-label="Glitter Goddess Jen home"><img src="assets/logo.png" alt=""></a>
-<nav aria-label="Main"><a href="about.html" aria-current="page">About Me</a><span aria-hidden="true">♦</span><a href="kinks.html">My Kinks</a><span aria-hidden="true">♦</span><a href="gifts.html">Gifts For A Goddess</a><span aria-hidden="true">♦</span><a href="audience.html">Request An Audience</a></nav>
+<nav aria-label="Main"><a href="about.html" aria-current="page">About Me</a><span aria-hidden="true">✦</span><a href="kinks.html">My Kinks</a><span aria-hidden="true">✦</span><a href="gifts.html">Gifts For A Goddess</a><span aria-hidden="true">✦</span><a href="audience.html">Request An Audience</a></nav>
 </header>
-<main class="inside">
-<h1>About Me</h1>
-<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
-<p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+<main class="inside about">
+  <h1>About Me</h1>
+  <div class="bio">
+    <div class="tabs" role="tablist" aria-label="About Me">
+      <button role="tab" id="tab-who" aria-controls="who" aria-selected="true"><span>Who I Am</span></button>
+      <button role="tab" id="tab-community" aria-controls="community" aria-selected="false" tabindex="-1"><span>Community Involvement</span></button>
+      <button role="tab" id="tab-professional" aria-controls="professional" aria-selected="false" tabindex="-1"><span>Professional Domme</span></button>
+      <button role="tab" id="tab-lifestyle" aria-controls="lifestyle" aria-selected="false" tabindex="-1"><span>Lifestyle Domme</span></button>
+    </div>
+    <div class="panels">
+      <section role="tabpanel" id="who" aria-labelledby="tab-who" tabindex="0">
+        <div>
+          <p>✨ Welcome to my world. I am Glitter Goddess, a confident, sensual, and unapologetically dominant woman who has embraced the BDSM lifestyle for over 14 years. My journey has been about more than dominance. It has been about self-discovery, empowerment, confidence, connection, and understanding the beauty of power exchange.</p>
+          <p>I believe a true Goddess doesn’t need to demand attention. Her presence speaks for itself. She knows her worth, understands her power, and never apologizes for either.</p>
+          <p><em>Remember: The sparkle may catch your eye, but the Goddess is what will hold your attention. ✨</em></p>
+        </div>
+        <div class="photo" aria-hidden="true"></div>
+      </section>
+      <section role="tabpanel" id="community" aria-labelledby="tab-community" tabindex="0" hidden>
+        <div>
+          <p>Join me at local munches or at Deviance, the local BDSM club in Largo. I enjoy guiding those who are curious about the lifestyle, helping newcomers understand themselves, and connecting with submissives who are eager to learn, grow, and explore what serving a confident woman can mean.</p>
+          <p>You can find me volunteering on FemDome Fridays at Deviance. I am a Resident Educator who teaches others about safe BDSM play and FemDom dynamics.</p>
+          <p>One of my greatest passions is empowering other women to embrace their confidence, discover their strength, and unapologetically own who they are. That passion helped inspire the creation of the Tampa Bay FemDom Society, a community dedicated to bringing women together, celebrating female dominance, and creating opportunities for connection, education, and growth. We host quarterly FemDom events in the Tampa Bay area.</p>
+        </div>
+        <div class="photo" aria-hidden="true"></div>
+      </section>
+      <section role="tabpanel" id="professional" aria-labelledby="tab-professional" tabindex="0" hidden>
+        <div>
+          <p>✨ As a professional Dominatrix, I take pride in embodying feminine authority and creating experiences where dominance and submission are explored with intention, communication, respect, and mutual understanding.</p>
+          <p>Want to experience this for yourself? <a href="audience.html">Request an audience with me.</a></p>
+        </div>
+        <div class="photo" aria-hidden="true"></div>
+      </section>
+      <section role="tabpanel" id="lifestyle" aria-labelledby="tab-lifestyle" tabindex="0" hidden>
+        <div>
+          <p>As a lifestyle Domme, I devote myself to developing strong bonds with the submissives who are lucky enough to be called MINE. I value my submissive partners and appreciate their lasting devotion. Only a lucky few will ever have this privilege. Do you think you are worthy?</p>
+          <p>To those who feel drawn to submission, I invite you to get to know the woman behind the title. I value genuine connections, consistency, honesty, respect, loyalty, and those who understand that submission is something meaningful to offer, not something to take for granted.</p>
+        </div>
+        <div class="photo" aria-hidden="true"></div>
+      </section>
+    </div>
+  </div>
 </main>
 </body></html>
